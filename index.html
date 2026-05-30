@@ -1,0 +1,1683 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Session 8 – Geopolitical Relations and Business: Old and New Cold Wars | GPEB MiM</title>
+<style>
+  :root {
+    --lbs-navy: #1a2744;
+    --lbs-blue: #003087;
+    --lbs-gold: #c8a84b;
+    --lbs-light: #f4f6fb;
+    --lbs-red: #c0392b;
+    --accent: #2980b9;
+    --text-dark: #1a1a2e;
+    --text-light: #f0f4ff;
+    --slide-radius: 14px;
+    --shadow: 0 8px 40px rgba(26,39,68,0.18);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #0f1623;
+    color: var(--text-dark);
+    min-height: 100vh;
+    overflow: hidden;
+  }
+
+  /* --- PRESENTATION WRAPPER --- */
+  #presentation {
+    width: 100vw; height: 100vh;
+    display: flex; flex-direction: column;
+    position: relative;
+  }
+
+  /* --- TOP BAR --- */
+  #topbar {
+    background: var(--lbs-navy);
+    color: white;
+    padding: 8px 24px;
+    display: flex; align-items: center; justify-content: space-between;
+    font-size: 13px; flex-shrink: 0;
+    border-bottom: 2px solid var(--lbs-gold);
+  }
+  #topbar .course-label { font-weight: 700; color: var(--lbs-gold); letter-spacing: 0.04em; }
+  #topbar .session-label { opacity: 0.85; }
+  #topbar .slide-counter { font-weight: 600; background: rgba(200,168,75,0.2); padding: 2px 12px; border-radius: 20px; border: 1px solid var(--lbs-gold); }
+
+  /* --- SLIDE AREA --- */
+  #slide-area {
+    flex: 1; display: flex; align-items: center; justify-content: center;
+    padding: 16px 24px;
+    overflow: hidden;
+    position: relative;
+  }
+
+  .slide {
+    width: 100%; max-width: 1100px;
+    background: white;
+    border-radius: var(--slide-radius);
+    box-shadow: var(--shadow);
+    display: none;
+    flex-direction: column;
+    min-height: 0;
+    max-height: calc(100vh - 130px);
+    overflow: hidden;
+    animation: slideIn 0.35s ease;
+  }
+  .slide.active { display: flex; }
+  @keyframes slideIn {
+    from { opacity: 0; transform: translateX(30px); }
+    to   { opacity: 1; transform: translateX(0); }
+  }
+
+  /* --- SLIDE HEADER --- */
+  .slide-header {
+    background: linear-gradient(135deg, var(--lbs-navy) 0%, var(--lbs-blue) 100%);
+    color: white; padding: 18px 32px 16px;
+    border-radius: var(--slide-radius) var(--slide-radius) 0 0;
+    flex-shrink: 0;
+  }
+  .slide-header .tag {
+    font-size: 11px; font-weight: 700; letter-spacing: 0.12em;
+    text-transform: uppercase; color: var(--lbs-gold); margin-bottom: 4px;
+  }
+  .slide-header h1 { font-size: 1.65em; font-weight: 800; line-height: 1.2; }
+  .slide-header h2 { font-size: 1.25em; font-weight: 700; line-height: 1.25; }
+  .slide-header .subtitle { font-size: 0.92em; opacity: 0.82; margin-top: 5px; }
+  .slide-header .guiding-q {
+    margin-top: 8px; padding: 8px 14px; background: rgba(200,168,75,0.18);
+    border-left: 3px solid var(--lbs-gold); border-radius: 0 6px 6px 0;
+    font-size: 0.88em; font-style: italic; line-height: 1.5;
+  }
+
+  /* --- SLIDE BODY --- */
+  .slide-body {
+    padding: 20px 32px 24px;
+    flex: 1; overflow-y: auto;
+    font-size: 0.92em; line-height: 1.65;
+  }
+  .slide-body::-webkit-scrollbar { width: 6px; }
+  .slide-body::-webkit-scrollbar-thumb { background: #c0c8dc; border-radius: 6px; }
+
+  /* --- TITLE SLIDE special --- */
+  .slide.title-slide .slide-header {
+    border-radius: var(--slide-radius);
+    padding: 48px 48px 40px;
+    flex: 1;
+    display: flex; flex-direction: column; justify-content: center;
+    background: linear-gradient(135deg, #0d1933 0%, #1a2744 40%, #003087 100%);
+  }
+  .slide.title-slide { background: var(--lbs-navy); }
+  .slide.title-slide .slide-header .session-num {
+    font-size: 14px; font-weight: 700; letter-spacing: 0.15em; color: var(--lbs-gold); text-transform: uppercase;
+    margin-bottom: 12px;
+  }
+  .slide.title-slide .slide-header h1 { font-size: 2.2em; max-width: 700px; }
+  .slide.title-slide .slide-header .meta { margin-top: 20px; font-size: 13px; opacity: 0.7; display: flex; gap: 20px; flex-wrap: wrap; }
+  .slide.title-slide .slide-header .meta span { display: flex; align-items: center; gap: 5px; }
+  .slide.title-slide .slide-header .meta b { color: var(--lbs-gold); }
+
+  /* --- GRID LAYOUTS --- */
+  .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .grid-3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 14px; }
+  .grid-2-1 { display: grid; grid-template-columns: 2fr 1fr; gap: 16px; }
+
+  /* --- CARDS --- */
+  .card {
+    background: var(--lbs-light); border-radius: 10px;
+    padding: 14px 16px; border-left: 4px solid var(--lbs-blue);
+  }
+  .card.gold { border-left-color: var(--lbs-gold); }
+  .card.red { border-left-color: var(--lbs-red); }
+  .card.green { border-left-color: #27ae60; }
+  .card.purple { border-left-color: #8e44ad; }
+  .card h4 { font-size: 0.88em; font-weight: 700; color: var(--lbs-navy); margin-bottom: 6px; text-transform: uppercase; letter-spacing: 0.05em; }
+  .card p, .card li { font-size: 0.87em; color: #2c3e50; line-height: 1.55; }
+  .card ul { padding-left: 16px; }
+  .card ul li { margin-bottom: 3px; }
+
+  /* --- COMPARISON TABLE --- */
+  .compare-table { width: 100%; border-collapse: collapse; font-size: 0.85em; }
+  .compare-table th {
+    background: var(--lbs-navy); color: white; padding: 9px 12px;
+    text-align: left; font-size: 0.85em; font-weight: 700;
+  }
+  .compare-table th:first-child { background: var(--lbs-blue); }
+  .compare-table td { padding: 8px 12px; border-bottom: 1px solid #dde3f0; vertical-align: top; line-height: 1.45; }
+  .compare-table tr:nth-child(even) td { background: #f8f9fd; }
+  .compare-table td:first-child { font-weight: 600; color: var(--lbs-navy); background: #edf0fa; }
+
+  /* --- HIGHLIGHT BOX --- */
+  .highlight-box {
+    background: linear-gradient(135deg, #fffbf0, #fff8e6);
+    border: 1.5px solid var(--lbs-gold); border-radius: 10px;
+    padding: 14px 18px; margin: 12px 0;
+  }
+  .highlight-box .label { font-size: 11px; font-weight: 700; color: #b8860b; letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 4px; }
+  .highlight-box p { font-size: 0.88em; color: #4a3800; line-height: 1.6; }
+
+  /* --- KEY CONCEPT --- */
+  .key-concept {
+    display: flex; align-items: flex-start; gap: 12px;
+    background: #f0f4ff; border-radius: 10px; padding: 12px 16px; margin: 8px 0;
+  }
+  .key-concept .icon { font-size: 1.4em; flex-shrink: 0; margin-top: 2px; }
+  .key-concept .content h4 { font-size: 0.88em; font-weight: 700; color: var(--lbs-navy); margin-bottom: 3px; }
+  .key-concept .content p { font-size: 0.84em; color: #34495e; line-height: 1.5; }
+
+  /* --- STAT CALLOUT --- */
+  .stat-row { display: flex; gap: 14px; flex-wrap: wrap; margin: 12px 0; }
+  .stat-box {
+    flex: 1; min-width: 130px;
+    background: var(--lbs-navy); color: white;
+    border-radius: 10px; padding: 14px 16px; text-align: center;
+  }
+  .stat-box .number { font-size: 1.6em; font-weight: 800; color: var(--lbs-gold); }
+  .stat-box .label { font-size: 0.75em; opacity: 0.85; margin-top: 4px; line-height: 1.4; }
+
+  /* --- TIMELINE --- */
+  .timeline { position: relative; padding-left: 20px; margin: 10px 0; }
+  .timeline::before { content:''; position:absolute; left:7px; top:0; bottom:0; width:2px; background: var(--lbs-blue); }
+  .tl-item { position: relative; padding: 6px 0 6px 20px; }
+  .tl-item::before {
+    content:''; position:absolute; left:-6px; top:11px;
+    width:12px; height:12px; background: var(--lbs-gold);
+    border-radius: 50%; border: 2px solid white; box-shadow: 0 0 0 2px var(--lbs-blue);
+  }
+  .tl-item .year { font-size: 0.75em; font-weight: 700; color: var(--lbs-blue); text-transform: uppercase; }
+  .tl-item .event { font-size: 0.84em; color: #2c3e50; line-height: 1.4; }
+
+  /* --- EXAM SLIDE --- */
+  .exam-q { background: #fff3cd; border: 1.5px solid #f0c040; border-radius: 10px; padding: 12px 16px; margin: 8px 0; }
+  .exam-q .q-label { font-size: 10px; font-weight: 700; letter-spacing: 0.12em; color: #8a6400; text-transform: uppercase; margin-bottom: 5px; }
+  .exam-q p { font-size: 0.87em; color: #3d2800; font-weight: 600; line-height: 1.5; }
+  .exam-q .hint { font-size: 0.8em; color: #5c4000; font-weight: 400; margin-top: 5px; font-style: italic; }
+
+  /* --- FRAMEWORK BOX --- */
+  .framework {
+    background: linear-gradient(135deg, #eef2ff, #f8f9ff);
+    border: 1px solid #bbc8f0; border-radius: 10px; padding: 14px 18px;
+  }
+  .framework h4 { color: var(--lbs-navy); font-size: 0.9em; font-weight: 700; margin-bottom: 8px; }
+
+  /* --- SECTION DIVIDER SLIDE --- */
+  .slide.divider-slide .slide-header {
+    flex: 1; border-radius: var(--slide-radius);
+    display: flex; flex-direction: column; justify-content: center;
+    background: linear-gradient(135deg, #1a2744 0%, #2c3e6b 100%);
+    padding: 40px 48px;
+  }
+  .slide.divider-slide { background: var(--lbs-navy); }
+  .slide.divider-slide .module-num { font-size: 13px; font-weight: 700; color: var(--lbs-gold); letter-spacing: 0.15em; text-transform: uppercase; margin-bottom: 10px; }
+  .slide.divider-slide h2 { font-size: 2em; color: white; font-weight: 800; }
+  .slide.divider-slide p { color: rgba(255,255,255,0.75); font-size: 1em; margin-top: 10px; max-width: 600px; line-height: 1.6; }
+
+  /* --- BOTTOM CONTROLS --- */
+  #controls {
+    background: var(--lbs-navy); padding: 10px 24px;
+    display: flex; align-items: center; justify-content: space-between;
+    flex-shrink: 0; border-top: 1px solid rgba(200,168,75,0.2);
+  }
+  #controls .btn-group { display: flex; gap: 10px; align-items: center; }
+  .nav-btn {
+    background: rgba(255,255,255,0.08); color: white; border: 1px solid rgba(255,255,255,0.2);
+    padding: 7px 18px; border-radius: 6px; cursor: pointer; font-size: 13px; font-weight: 600;
+    transition: all 0.2s; display: flex; align-items: center; gap: 6px;
+  }
+  .nav-btn:hover { background: var(--lbs-gold); color: var(--lbs-navy); border-color: var(--lbs-gold); }
+  .nav-btn:disabled { opacity: 0.35; cursor: not-allowed; }
+  .export-btn {
+    background: var(--lbs-gold); color: var(--lbs-navy); border: none;
+    padding: 7px 16px; border-radius: 6px; cursor: pointer; font-size: 12px; font-weight: 700;
+    transition: all 0.2s; display: flex; align-items: center; gap: 5px;
+  }
+  .export-btn:hover { background: #e8c05a; }
+  .progress-bar { height: 3px; background: linear-gradient(90deg, var(--lbs-gold), var(--accent)); border-radius: 2px; transition: width 0.3s; }
+  #progress-wrap { position: absolute; top: 0; left: 0; right: 0; height: 3px; background: rgba(255,255,255,0.1); }
+
+  /* --- TOC --- */
+  .toc-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 6px; }
+  .toc-item {
+    display: flex; align-items: center; gap: 10px;
+    background: #f4f6fb; border-radius: 8px; padding: 8px 12px; cursor: pointer;
+    border: 1px solid #dde3f0; transition: all 0.2s;
+  }
+  .toc-item:hover { background: #e8edfa; border-color: var(--lbs-blue); }
+  .toc-item .num { font-size: 0.8em; font-weight: 700; color: var(--lbs-gold); background: var(--lbs-navy); padding: 2px 7px; border-radius: 12px; flex-shrink: 0; }
+  .toc-item .text { font-size: 0.83em; color: var(--lbs-navy); font-weight: 600; line-height: 1.3; }
+
+  /* TOOLTIP/BADGE */
+  .badge { display: inline-block; font-size: 10px; font-weight: 700; letter-spacing: 0.05em; padding: 2px 8px; border-radius: 10px; text-transform: uppercase; margin-right: 4px; }
+  .badge-oatley { background: #e8f0fe; color: #1a56db; }
+  .badge-rodrik { background: #e8fde8; color: #1a7a1a; }
+  .badge-wef { background: #fff3e0; color: #b45309; }
+  .badge-bcg { background: #fde8e8; color: #9b1c1c; }
+
+  /* PRINT */
+  @media print {
+    body { background: white; overflow: visible; }
+    #topbar, #controls { display: none; }
+    #slide-area { padding: 0; height: auto; overflow: visible; }
+    .slide { display: flex !important; page-break-after: always; max-height: none; box-shadow: none; border-radius: 0; margin-bottom: 20px; }
+    .slide-body { overflow: visible; }
+  }
+
+  /* Responsive */
+  @media (max-width: 768px) {
+    .grid-2, .grid-3, .grid-2-1 { grid-template-columns: 1fr; }
+    .slide-header h1 { font-size: 1.3em; }
+    .slide-header h2 { font-size: 1.05em; }
+    .stat-box .number { font-size: 1.2em; }
+    .toc-grid { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<div id="presentation">
+  <!-- TOP BAR -->
+  <div id="topbar">
+    <div>
+      <span class="course-label">GPEB — LBS MiM</span>
+      <span class="session-label"> &nbsp;|&nbsp; Module 2: Monetary Policy, Geopolitics & Trade</span>
+    </div>
+    <span class="slide-counter" id="slide-counter">1 / 22</span>
+  </div>
+
+  <!-- SLIDE AREA -->
+  <div id="slide-area">
+    <div id="progress-wrap"><div class="progress-bar" id="progress-bar" style="width:5%"></div></div>
+
+    <!-- ===================== SLIDE 1: TITLE ===================== -->
+    <div class="slide title-slide active" id="slide-1">
+      <div class="slide-header">
+        <div class="session-num">Session 8 &nbsp;·&nbsp; Module 2</div>
+        <h1>Geopolitical Relations and Business:<br>Old and New Cold Wars</h1>
+        <div class="subtitle" style="margin-top:14px;font-size:1em;line-height:1.6;max-width:700px;">
+          How does strategic rivalry reshape market access, technology, finance, and corporate risk?
+        </div>
+        <div class="meta">
+          <span>📚 <b>Core:</b> Oatley — Power, Interdependence, Economic Statecraft</span>
+          <span>📖 <b>Supp.:</b> Rodrik — Limits of Hyper-Globalisation</span>
+          <span>🌍 <b>Lens:</b> Nigeria / Africa / Global</span>
+        </div>
+        <div style="margin-top:22px;display:flex;gap:10px;flex-wrap:wrap;">
+          <span style="background:rgba(200,168,75,0.25);border:1px solid var(--lbs-gold);color:var(--lbs-gold);padding:4px 14px;border-radius:20px;font-size:12px;font-weight:700;">US–China Rivalry</span>
+          <span style="background:rgba(200,168,75,0.25);border:1px solid var(--lbs-gold);color:var(--lbs-gold);padding:4px 14px;border-radius:20px;font-size:12px;font-weight:700;">Economic Statecraft</span>
+          <span style="background:rgba(200,168,75,0.25);border:1px solid var(--lbs-gold);color:var(--lbs-gold);padding:4px 14px;border-radius:20px;font-size:12px;font-weight:700;">Weaponized Interdependence</span>
+          <span style="background:rgba(200,168,75,0.25);border:1px solid var(--lbs-gold);color:var(--lbs-gold);padding:4px 14px;border-radius:20px;font-size:12px;font-weight:700;">Supply Chain Fragmentation</span>
+          <span style="background:rgba(200,168,75,0.25);border:1px solid var(--lbs-gold);color:var(--lbs-gold);padding:4px 14px;border-radius:20px;font-size:12px;font-weight:700;">Corporate Risk Strategy</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===================== SLIDE 2: AGENDA ===================== -->
+    <div class="slide" id="slide-2">
+      <div class="slide-header">
+        <div class="tag">Agenda</div>
+        <h2>Session Roadmap</h2>
+        <div class="subtitle">12 thematic blocks + exam preparation</div>
+      </div>
+      <div class="slide-body">
+        <div class="toc-grid">
+          <div class="toc-item" onclick="goToSlide(3)"><span class="num">1</span><span class="text">IPE Foundations: Power & Interdependence</span></div>
+          <div class="toc-item" onclick="goToSlide(4)"><span class="num">2</span><span class="text">The Old Cold War: US–Soviet Rivalry</span></div>
+          <div class="toc-item" onclick="goToSlide(5)"><span class="num">3</span><span class="text">The New Cold War: US–China Competition</span></div>
+          <div class="toc-item" onclick="goToSlide(6)"><span class="num">4</span><span class="text">Old vs New Cold War: Key Differences</span></div>
+          <div class="toc-item" onclick="goToSlide(7)"><span class="num">5</span><span class="text">Economic Statecraft Toolkit</span></div>
+          <div class="toc-item" onclick="goToSlide(8)"><span class="num">6</span><span class="text">Weaponized Interdependence</span></div>
+          <div class="toc-item" onclick="goToSlide(9)"><span class="num">7</span><span class="text">Technology War: Chips, AI & Critical Minerals</span></div>
+          <div class="toc-item" onclick="goToSlide(10)"><span class="num">8</span><span class="text">Supply Chain Fragmentation & De-risking</span></div>
+          <div class="toc-item" onclick="goToSlide(11)"><span class="num">9</span><span class="text">The Russia–Ukraine War & Energy Geopolitics</span></div>
+          <div class="toc-item" onclick="goToSlide(12)"><span class="num">10</span><span class="text">WEF Global Risks 2026</span></div>
+          <div class="toc-item" onclick="goToSlide(14)"><span class="num">11</span><span class="text">Africa & Nigeria: Geopolitical Positioning</span></div>
+          <div class="toc-item" onclick="goToSlide(16)"><span class="num">12</span><span class="text">Corporate Strategy Under Geopolitical Risk</span></div>
+          <div class="toc-item" onclick="goToSlide(19)"><span class="num">🎓</span><span class="text">Exam Preparation (A-Grade Toolkit)</span></div>
+          <div class="toc-item" onclick="goToSlide(22)"><span class="num">📚</span><span class="text">Key Readings & References</span></div>
+        </div>
+        <div class="highlight-box" style="margin-top:14px;">
+          <div class="label">Guiding Question</div>
+          <p><em>"How does strategic rivalry reshape market access, technology, finance, and corporate risk?"</em> — keep this question in mind throughout every slide.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===================== SLIDE 3: IPE FOUNDATIONS ===================== -->
+    <div class="slide" id="slide-3">
+      <div class="slide-header">
+        <div class="tag">Block 1 — Theoretical Foundation</div>
+        <h2>Power, Interdependence & International Political Economy</h2>
+        <div class="guiding-q">📖 <em>Oatley (2022)</em>: IPE studies how politics shape the global economy and how the global economy shapes politics — focusing on winners and losers of global exchange.</div>
+      </div>
+      <div class="slide-body">
+        <div class="grid-2">
+          <div>
+            <div class="key-concept">
+              <div class="icon">⚖️</div>
+              <div class="content">
+                <h4>What is IPE?</h4>
+                <p>The study of how political power and economic forces interact. Distributive conflicts — who wins and who loses — drive both domestic and international policy choices.</p>
+              </div>
+            </div>
+            <div class="key-concept">
+              <div class="icon">🔗</div>
+              <div class="content">
+                <h4>Interdependence</h4>
+                <p>States and firms are linked through trade, finance, and production. Deep integration creates mutual benefit <em>but also vulnerability</em> — leverage for those who control key nodes.</p>
+              </div>
+            </div>
+            <div class="key-concept">
+              <div class="icon">🏛️</div>
+              <div class="content">
+                <h4>Three IPE Traditions</h4>
+                <p><strong>Mercantilism:</strong> State uses economy to build power. <strong>Liberalism:</strong> Markets produce mutual gains. <strong>Marxism:</strong> Capitalism creates structural inequality. Today's rivalry blends all three.</p>
+              </div>
+            </div>
+          </div>
+          <div>
+            <div class="card gold">
+              <h4>Power in the Global Economy (Oatley)</h4>
+              <ul>
+                <li><strong>Market power:</strong> ability to set terms of trade</li>
+                <li><strong>Structural power:</strong> control over rules, institutions, standards (e.g., dollar dominance)</li>
+                <li><strong>Network power:</strong> centrality in critical global networks (SWIFT, semiconductor supply chains)</li>
+                <li><strong>Agenda-setting:</strong> shaping what is discussed in WTO, G20, IMF</li>
+              </ul>
+            </div>
+            <div class="card" style="margin-top:12px;">
+              <h4>The Distributional Core</h4>
+              <p>Every economic policy creates winners and losers. Geopolitical rivalry is <strong>distributive conflict at the international level</strong>. When the US bans chip exports to China, semiconductor firms in Taiwan and South Korea must choose sides — their market access is redistributed by politics.</p>
+            </div>
+            <div class="highlight-box" style="margin-top:10px;">
+              <div class="label">Managerial Insight</div>
+              <p>Firms do not operate in a political vacuum. Understanding power dynamics in the global economy is prerequisite to formulating viable market and non-market strategy.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===================== SLIDE 4: OLD COLD WAR ===================== -->
+    <div class="slide" id="slide-4">
+      <div class="slide-header">
+        <div class="tag">Block 2 — Historical Context</div>
+        <h2>The Old Cold War: US–Soviet Rivalry (1947–1991)</h2>
+        <div class="subtitle">Ideological, military, and economic competition between two near-closed blocs</div>
+      </div>
+      <div class="slide-body">
+        <div class="grid-2">
+          <div>
+            <div class="card">
+              <h4>Nature of Rivalry</h4>
+              <ul>
+                <li>Ideological divide: Liberal capitalism vs. Soviet socialism</li>
+                <li>Two near-autarkic blocs — minimal economic integration between adversaries</li>
+                <li>Competition through proxy wars, arms race, space race</li>
+                <li>Marshall Plan (1948): US used economic power to bind Western Europe</li>
+                <li>Nuclear deterrence stabilized the standoff — MAD doctrine</li>
+              </ul>
+            </div>
+            <div class="card gold" style="margin-top:12px;">
+              <h4>Business Environment</h4>
+              <ul>
+                <li>Western firms operated in the non-communist world</li>
+                <li>Trade with Soviet bloc was minimal and controlled (COCOM)</li>
+                <li>Cold War funded massive R&D: semiconductors, internet (ARPANET), satellites</li>
+                <li>Military-industrial complex shaped corporate strategy in the West</li>
+                <li>African/developing nations = ideological battleground for alignment</li>
+              </ul>
+            </div>
+          </div>
+          <div>
+            <div class="timeline">
+              <div class="tl-item">
+                <div class="year">1947</div>
+                <div class="event">Truman Doctrine & Marshall Plan — US containment strategy; economic aid as geopolitical tool</div>
+              </div>
+              <div class="tl-item">
+                <div class="year">1949</div>
+                <div class="event">NATO formed; Soviet atomic bomb tested — bipolar balance of terror begins</div>
+              </div>
+              <div class="tl-item">
+                <div class="year">1950s–60s</div>
+                <div class="event">Korea, Cuba, Vietnam — proxy conflict shapes business risk in developing world</div>
+              </div>
+              <div class="tl-item">
+                <div class="year">1971</div>
+                <div class="event">Nixon opens China — strategic rebalancing, splits socialist bloc</div>
+              </div>
+              <div class="tl-item">
+                <div class="year">1980s</div>
+                <div class="event">Reagan arms build-up; USSR over-extends; African nations caught in debt crises</div>
+              </div>
+              <div class="tl-item">
+                <div class="year">1991</div>
+                <div class="event">Soviet collapse — US unipolar moment; WTO created 1995; China joins 2001</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===================== SLIDE 5: NEW COLD WAR ===================== -->
+    <div class="slide" id="slide-5">
+      <div class="slide-header">
+        <div class="tag">Block 3 — Contemporary Rivalry</div>
+        <h2>The New Cold War: US–China Strategic Competition</h2>
+        <div class="subtitle">Rivalry embedded in deep economic integration — the paradox of competitive interdependence</div>
+      </div>
+      <div class="slide-body">
+        <div class="stat-row">
+          <div class="stat-box"><div class="number">$688B</div><div class="label">US–China bilateral trade (2023) despite rivalry</div></div>
+          <div class="stat-box"><div class="number">#1</div><div class="label">WEF 2026: Geoeconomic confrontation — top global risk</div></div>
+          <div class="stat-box"><div class="number">92%</div><div class="label">Nvidia's GPU market share pre-2025 — now a battleground</div></div>
+          <div class="stat-box"><div class="number">+8</div><div class="label">Positions geoeconomic risk jumped in WEF 2026 rankings</div></div>
+        </div>
+        <div class="grid-2" style="margin-top:14px;">
+          <div>
+            <div class="card">
+              <h4>Origins of the New Cold War</h4>
+              <ul>
+                <li><strong>2008:</strong> China surpasses Germany as world's largest exporter</li>
+                <li><strong>2013:</strong> Belt and Road Initiative — infrastructure statecraft</li>
+                <li><strong>2018:</strong> US–China trade war; Trump tariffs on $550B Chinese goods</li>
+                <li><strong>2020–22:</strong> COVID-19 exposes supply chain vulnerabilities</li>
+                <li><strong>2022–25:</strong> Chip wars, export controls, Russia–Ukraine polarization</li>
+                <li><strong>2025–26:</strong> AI race, critical minerals weaponization, Taiwan risk</li>
+              </ul>
+            </div>
+          </div>
+          <div>
+            <div class="card red">
+              <h4>Key Arenas of Competition</h4>
+              <ul>
+                <li>🖥️ <strong>Technology:</strong> AI, semiconductors, 5G, quantum computing</li>
+                <li>⛏️ <strong>Critical minerals:</strong> rare earths, lithium, cobalt</li>
+                <li>💰 <strong>Finance:</strong> dollar hegemony vs. yuan internationalization; SWIFT vs. CIPS</li>
+                <li>🌐 <strong>Digital infrastructure:</strong> Huawei vs. Western telecoms</li>
+                <li>🛳️ <strong>Trade blocs:</strong> CPTPP, RCEP, Inflation Reduction Act</li>
+                <li>🌍 <strong>Africa/Global South:</strong> competition for influence, contracts, votes</li>
+              </ul>
+            </div>
+            <div class="highlight-box" style="margin-top:10px;">
+              <div class="label">BCG 2026 Key Finding</div>
+              <p>CEOs must treat geopolitical risk with the same strategic urgency as digitization, AI, and climate change. The era of assuming a stable open trading order is over. (BCG, 2025)</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===================== SLIDE 6: COMPARISON ===================== -->
+    <div class="slide" id="slide-6">
+      <div class="slide-header">
+        <div class="tag">Block 4 — Comparative Analysis</div>
+        <h2>Old Cold War vs. New Cold War: Critical Differences</h2>
+        <div class="subtitle">The new rivalry is far more complex because it is embedded in mutual economic dependence</div>
+      </div>
+      <div class="slide-body">
+        <table class="compare-table">
+          <thead>
+            <tr>
+              <th>Dimension</th>
+              <th>🇺🇸 vs 🇷🇺 Old Cold War (1947–91)</th>
+              <th>🇺🇸 vs 🇨🇳 New Cold War (2018–present)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Economic Integration</td>
+              <td>Minimal — two near-autarkic blocs</td>
+              <td>Deep — China is the world's #1 trading nation; $688B US–China trade</td>
+            </tr>
+            <tr>
+              <td>Ideological Divide</td>
+              <td>Sharp: liberal democracy vs. Soviet socialism</td>
+              <td>Blurred: China uses capitalist tools but maintains authoritarian state</td>
+            </tr>
+            <tr>
+              <td>Military Balance</td>
+              <td>Peer competitors from the start (nuclear parity)</td>
+              <td>US still superior militarily but China catching up — unstable transition</td>
+            </tr>
+            <tr>
+              <td>Battleground</td>
+              <td>European land front; proxy conflicts in Africa/Asia</td>
+              <td>Naval (South China Sea), tech stacks, supply chains, digital infrastructure</td>
+            </tr>
+            <tr>
+              <td>Tools of Competition</td>
+              <td>Arms race, military alliances, ideology, aid</td>
+              <td>Export controls, sanctions, industrial policy, BRI, tech standards</td>
+            </tr>
+            <tr>
+              <td>Third-Party Position</td>
+              <td>Forced to choose a bloc (Non-Aligned Movement exception)</td>
+              <td>Many states (Africa, SE Asia) play both sides — strategic ambiguity</td>
+            </tr>
+            <tr>
+              <td>Communication/Crisis Mgmt</td>
+              <td>Hotline, arms control treaties (SALT, START)</td>
+              <td>Weak institutional mechanisms; few arms control frameworks</td>
+            </tr>
+            <tr>
+              <td>Business Implication</td>
+              <td>Operate in Western bloc; Soviet bloc excluded</td>
+              <td>Cannot easily decouple; must manage dual regulatory regimes</td>
+            </tr>
+          </tbody>
+        </table>
+        <div class="highlight-box" style="margin-top:12px;">
+          <div class="label">Critical Insight (Farrell & Newman)</div>
+          <p>The key difference: in the Old Cold War, enemies were separated. In the New Cold War, rivals are <strong>deeply entangled</strong> — making economic coercion both more powerful and more self-wounding. "Weaponized interdependence" is the defining concept.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===================== SLIDE 7: ECONOMIC STATECRAFT ===================== -->
+    <div class="slide" id="slide-7">
+      <div class="slide-header">
+        <div class="tag">Block 5 — Economic Statecraft</div>
+        <h2>The Economic Statecraft Toolkit</h2>
+        <div class="subtitle">How states use economic instruments to achieve strategic political objectives</div>
+      </div>
+      <div class="slide-body">
+        <div class="grid-3">
+          <div class="card">
+            <h4>🚫 Sanctions</h4>
+            <ul>
+              <li>Financial sanctions (SWIFT exclusion, asset freeze)</li>
+              <li>Targeted individual/entity sanctions</li>
+              <li>Secondary sanctions (punish third parties)</li>
+              <li><em>Example:</em> Iran, Russia, North Korea</li>
+            </ul>
+          </div>
+          <div class="card red">
+            <h4>📦 Export Controls</h4>
+            <ul>
+              <li>Restrict transfer of sensitive technology</li>
+              <li>Entity lists (Huawei, CNOOC)</li>
+              <li>Foreign Direct Product Rule (FDPR)</li>
+              <li><em>Example:</em> US ban on advanced chips to China (Oct 2022, March 2025)</li>
+            </ul>
+          </div>
+          <div class="card gold">
+            <h4>🏭 Industrial Policy</h4>
+            <ul>
+              <li>Subsidies for strategic industries</li>
+              <li>Reshoring incentives (CHIPS Act, IRA)</li>
+              <li>Buy-American provisions</li>
+              <li><em>China:</em> Made in China 2025; semiconductor subsidies</li>
+            </ul>
+          </div>
+          <div class="card green">
+            <h4>💱 Financial Coercion</h4>
+            <ul>
+              <li>Dollar weaponization (control of reserve currency)</li>
+              <li>Blocking access to IMF/World Bank</li>
+              <li>Currency manipulation accusations</li>
+              <li><em>Counter:</em> CIPS system, BRICS currency proposals</li>
+            </ul>
+          </div>
+          <div class="card purple">
+            <h4>🌐 Infrastructure Statecraft</h4>
+            <ul>
+              <li>Belt & Road Initiative (140+ countries)</li>
+              <li>US-led "Build Back Better World" (B3W)</li>
+              <li>Huawei 5G infrastructure expansion</li>
+              <li>Debt diplomacy / port access</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h4>⛏️ Resource Control</h4>
+            <ul>
+              <li>Weaponizing rare earth exports</li>
+              <li>China controls 60%+ of rare earth processing</li>
+              <li>April 2025: China restricted 7 rare earths (gallium, germanium)</li>
+              <li>Critical minerals = new oil in geopolitics</li>
+            </ul>
+          </div>
+        </div>
+        <div class="highlight-box" style="margin-top:12px;">
+          <div class="label">Oatley Framework</div>
+          <p>Economic statecraft reflects the mercantilist logic that economic activity must serve national power. The state actively shapes resource allocation toward strategic industries — the "state-centred approach to trade politics" (Ch. 5, Oatley).</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===================== SLIDE 8: WEAPONIZED INTERDEPENDENCE ===================== -->
+    <div class="slide" id="slide-8">
+      <div class="slide-header">
+        <div class="tag">Block 6 — Core Concept</div>
+        <h2>Weaponized Interdependence</h2>
+        <div class="subtitle">Farrell & Newman (2019) — The key analytical framework for understanding today's geoeconomics</div>
+      </div>
+      <div class="slide-body">
+        <div class="grid-2-1">
+          <div>
+            <div class="framework">
+              <h4>📌 The Concept (Farrell & Newman, 2019)</h4>
+              <p style="font-size:0.87em;line-height:1.6;">Global economic networks (finance, internet, supply chains) have <strong>chokepoints</strong> — nodes through which nearly all flows must pass. States that control these chokepoints can "weaponize" them to coerce others. Two mechanisms:</p>
+              <div style="margin-top:10px;display:flex;flex-direction:column;gap:8px;">
+                <div style="background:#e8f0fe;border-radius:8px;padding:10px 14px;">
+                  <b style="color:#1a56db;font-size:0.85em;">⚡ Panopticon Effect</b>
+                  <p style="font-size:0.82em;color:#1e3a8a;margin-top:3px;">Using a network chokepoint to gather intelligence on all flows passing through — surveillance power. Example: SWIFT gives US intelligence on global financial transfers.</p>
+                </div>
+                <div style="background:#fde8e8;border-radius:8px;padding:10px 14px;">
+                  <b style="color:#9b1c1c;font-size:0.85em;">🔒 Chokepoint Effect</b>
+                  <p style="font-size:0.82em;color:#7f1d1d;margin-top:3px;">Selectively restricting access to a chokepoint to coerce or punish. Example: Excluding Russia from SWIFT; cutting off Huawei from US chip technology.</p>
+                </div>
+              </div>
+            </div>
+            <div class="card" style="margin-top:12px;">
+              <h4>Real-World Applications</h4>
+              <ul>
+                <li><strong>SWIFT (Finance):</strong> Excluding Iran & Russia forces third-party compliance worldwide</li>
+                <li><strong>Semiconductors:</strong> US controls design tools (EDA software) — effectively controls global chip production</li>
+                <li><strong>Cloud/Internet:</strong> US hyperscalers control global data infrastructure</li>
+                <li><strong>Rare earths:</strong> China controls processing — can choke EV, defense industries</li>
+              </ul>
+            </div>
+          </div>
+          <div>
+            <div class="card gold">
+              <h4>Why This Matters</h4>
+              <p style="font-size:0.85em;line-height:1.6;">Interdependence was supposed to prevent conflict. Liberals argued economic ties make war too costly. But Farrell & Newman showed: the <em>asymmetry</em> of interdependence is itself a weapon. The more dependent you are on a network node you don't control, the more vulnerable you are.</p>
+            </div>
+            <div class="card red" style="margin-top:12px;">
+              <h4>Business Risk</h4>
+              <p style="font-size:0.85em;line-height:1.6;">Firms operating in highly networked industries (tech, finance, pharma, defence) may find their operations disrupted by state actions targeting competitors' networks. A Nigerian bank using SWIFT, a Kenyan firm using Huawei infrastructure — all are potential collateral damage.</p>
+            </div>
+            <div style="background:#fff8e6;border:1px solid var(--lbs-gold);border-radius:8px;padding:10px 14px;margin-top:12px;font-size:0.82em;color:#5a3e00;">
+              <b>Rodrik's Critique:</b> The logic of weaponized interdependence validates Rodrik's argument that "hyper-globalization" was politically unsustainable — nations didn't anticipate that deep integration would expose them to coercion, not just opportunity.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===================== SLIDE 9: TECH WAR ===================== -->
+    <div class="slide" id="slide-9">
+      <div class="slide-header">
+        <div class="tag">Block 7 — Technology Dimension</div>
+        <h2>The Technology War: Semiconductors, AI & Critical Minerals</h2>
+        <div class="subtitle">Control of the technological stack is the new frontier of great-power competition</div>
+      </div>
+      <div class="slide-body">
+        <div class="stat-row">
+          <div class="stat-box"><div class="number">~90%</div><div class="label">Advanced chips made by TSMC (Taiwan) — one chokepoint</div></div>
+          <div class="stat-box"><div class="number">600K</div><div class="label">Huawei Ascend 910C processors planned (2026) — China's response</div></div>
+          <div class="stat-box"><div class="number">60%+</div><div class="label">China's share of global rare earth processing</div></div>
+          <div class="stat-box"><div class="number">$52B</div><div class="label">US CHIPS & Science Act (2022) — reshoring semiconductor production</div></div>
+        </div>
+        <div class="grid-2" style="margin-top:14px;">
+          <div>
+            <div class="card">
+              <h4>The Semiconductor Battlefield</h4>
+              <ul>
+                <li>Chips = "crude oil of the 21st century" (Chris Miller, <em>Chip War</em>)</li>
+                <li>US controls chip design tools (Cadence, Synopsys), and key IP</li>
+                <li>TSMC (Taiwan) manufactures most advanced chips — creates geopolitical flashpoint</li>
+                <li>Oct 2022 / March 2025: US export controls on advanced AI chips (A100, H100) to China</li>
+                <li>ASML (Netherlands) banned from selling EUV machines to China under US pressure</li>
+                <li>China response: Huawei Mate 60 Pro (2023) — 7nm chip, proof of domestic progress</li>
+              </ul>
+            </div>
+          </div>
+          <div>
+            <div class="card red">
+              <h4>AI as Strategic Weapon</h4>
+              <ul>
+                <li>AI superiority = military, economic, and surveillance advantage</li>
+                <li>US companies (OpenAI, Google DeepMind) vs. Chinese (Baidu, Huawei, DeepSeek)</li>
+                <li>DeepSeek R1 (Jan 2025): China trained frontier AI at fraction of US cost — shocked markets</li>
+                <li>Data sovereignty: who controls the training data controls the AI</li>
+                <li>Governments requiring AI-driven decisions to use domestically approved systems</li>
+              </ul>
+            </div>
+            <div class="card gold" style="margin-top:12px;">
+              <h4>Critical Minerals: New Geopolitical Currency</h4>
+              <ul>
+                <li>EV batteries, wind turbines, fighter jets need rare earths (neodymium, dysprosium)</li>
+                <li>China controls ~85% of rare earth refining globally</li>
+                <li>April 2025: China restricted 7 rare-earth elements in response to US chip bans</li>
+                <li>Africa opportunity: DRC (cobalt), Nigeria (lithium), Zambia (copper)</li>
+                <li>US Critical Minerals Strategy (2023) targets supply chain diversification to Africa</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===================== SLIDE 10: SUPPLY CHAINS ===================== -->
+    <div class="slide" id="slide-10">
+      <div class="slide-header">
+        <div class="tag">Block 8 — Supply Chain Strategy</div>
+        <h2>Supply Chain Fragmentation: Decoupling, De-risking & Friend-shoring</h2>
+        <div class="subtitle">The era of efficiency-only supply chains is ending; geopolitical resilience now matters equally</div>
+      </div>
+      <div class="slide-body">
+        <div class="grid-2">
+          <div>
+            <div class="key-concept">
+              <div class="icon">✂️</div>
+              <div class="content">
+                <h4>Decoupling</h4>
+                <p>Complete separation of supply chains from a rival economy. Sought by hardliners in both US and China. Practically very difficult given interdependence — rarely achieved fully.</p>
+              </div>
+            </div>
+            <div class="key-concept">
+              <div class="icon">🛡️</div>
+              <div class="content">
+                <h4>De-risking (EU/US approach)</h4>
+                <p>Not full separation, but reducing dependency in critical sectors (chips, medicines, energy). Official EU & Biden/Trump policy post-2023. Maintain trade but not strategic vulnerability.</p>
+              </div>
+            </div>
+            <div class="key-concept">
+              <div class="icon">🤝</div>
+              <div class="content">
+                <h4>Friend-shoring / Near-shoring</h4>
+                <p>Relocating production to geopolitically aligned or nearby countries. Mexico (near-shore to US), Vietnam & India (China+1). Japan's Kyocera moved from China to Thailand and Vietnam.</p>
+              </div>
+            </div>
+            <div class="key-concept">
+              <div class="icon">🔄</div>
+              <div class="content">
+                <h4>Reshoring</h4>
+                <p>Bringing production back to the home country. US CHIPS Act incentivizes TSMC, Samsung, Intel to build US fabs. Costly but politically popular.</p>
+              </div>
+            </div>
+          </div>
+          <div>
+            <div class="card gold">
+              <h4>China+1 Strategy (Corporate Response)</h4>
+              <p style="font-size:0.85em;line-height:1.6;margin-bottom:8px;">MNCs increasingly hedge by maintaining China operations but adding capacity in:</p>
+              <ul>
+                <li>🇮🇳 <strong>India</strong> — Apple (iPhone), electronics</li>
+                <li>🇻🇳 <strong>Vietnam</strong> — Samsung, Nike, Intel</li>
+                <li>🇲🇽 <strong>Mexico</strong> — Tesla, automotive reshoring</li>
+                <li>🇮🇩 <strong>Indonesia</strong> — Minerals, manufacturing</li>
+                <li>🌍 <strong>Africa</strong> — Growing interest for critical minerals</li>
+              </ul>
+            </div>
+            <div class="card" style="margin-top:12px;">
+              <h4>Cost of Fragmentation</h4>
+              <p style="font-size:0.85em;line-height:1.6;">IMF estimates full decoupling could reduce global GDP by up to <strong>7%</strong> (~$7.4 trillion). WTO revised 2026 trade growth forecast down to <strong>1.8%</strong> from 2.5%. For emerging markets like Nigeria: trade fragmentation may open new partnership opportunities — but also risks exclusion from both blocs.</p>
+            </div>
+            <div class="highlight-box" style="margin-top:10px;">
+              <div class="label">Rodrik's Insight</div>
+              <p>Rodrik argued that "hyper-globalization, democracy and national sovereignty" cannot all coexist simultaneously — the "trilemma." Geopolitics is forcing states to prioritize sovereignty over hyper-globalization.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===================== SLIDE 11: RUSSIA-UKRAINE ===================== -->
+    <div class="slide" id="slide-11">
+      <div class="slide-header">
+        <div class="tag">Block 9 — Case Study</div>
+        <h2>Russia–Ukraine War: Energy Geopolitics & Business Risk</h2>
+        <div class="subtitle">The most significant geopolitical shock to global business since 9/11 — reshaping energy, food, and security architectures</div>
+      </div>
+      <div class="slide-body">
+        <div class="grid-2">
+          <div>
+            <div class="card red">
+              <h4>Economic Weapons Deployed</h4>
+              <ul>
+                <li>🚫 Russia excluded from SWIFT (Feb 2022) — textbook "weaponized interdependence"</li>
+                <li>💰 $300B+ Russian reserves frozen in Western central banks</li>
+                <li>⚡ Russia weaponized gas exports — cut Nord Stream supply to coerce EU</li>
+                <li>🌾 Black Sea grain deal collapse — global food price spike (developing world hit hardest)</li>
+                <li>🛢️ G7 oil price cap ($60/barrel) on Russian crude</li>
+              </ul>
+            </div>
+            <div class="card" style="margin-top:12px;">
+              <h4>Global Business Disruption</h4>
+              <ul>
+                <li>European energy crisis: gas prices 10x above normal (2022)</li>
+                <li>300+ MNCs exited Russia (McDonald's, BP, Shell, IKEA)</li>
+                <li>Supply chains for metals, fertilizers, neon gas (chips!) disrupted</li>
+                <li>Inflation spike worldwide — affected emerging markets including Nigeria</li>
+              </ul>
+            </div>
+          </div>
+          <div>
+            <div class="card gold">
+              <h4>Lessons for Business Strategy</h4>
+              <ul>
+                <li>Geopolitical risk = operational risk: exit cost Russia was enormous for MNCs</li>
+                <li>Political risk insurance and scenario planning became urgent post-Feb 2022</li>
+                <li>Energy security now treated as national security — LNG terminals built in record time in Europe</li>
+                <li>Reserve currency weaponization (Russia) accelerating BRICS de-dollarization efforts</li>
+              </ul>
+            </div>
+            <div class="card" style="margin-top:12px;">
+              <h4>Africa/Nigeria Angle</h4>
+              <ul>
+                <li>Nigeria & Africa received record LNG inquiries from Europe (2022–23)</li>
+                <li>African states largely abstained or voted against UN resolutions — "strategic ambiguity"</li>
+                <li>Food inflation hit Nigeria hard: wheat and fertiliser price spikes</li>
+                <li>Wagner Group active in Mali, Burkina Faso, Niger — geopolitical realignment</li>
+                <li>Russia-Africa summit (2023) — alternative alignment narrative</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===================== SLIDE 12: WEF RISKS ===================== -->
+    <div class="slide" id="slide-12">
+      <div class="slide-header">
+        <div class="tag">Block 10 — Global Risk Intelligence</div>
+        <h2>WEF Global Risks Report 2026: The Age of Competition</h2>
+        <div class="subtitle">Geoeconomic confrontation ranked #1 global risk for 2026 — the business implications are systemic</div>
+      </div>
+      <div class="slide-body">
+        <div class="grid-2">
+          <div>
+            <div class="card red">
+              <h4>🔴 Top 5 Risks — 2-Year Horizon (2026)</h4>
+              <ol style="padding-left:16px;font-size:0.86em;line-height:1.8;">
+                <li><strong>Geoeconomic confrontation</strong> ↑8 positions — #1 (18% say most likely to trigger crisis)</li>
+                <li>Extreme weather events</li>
+                <li>Armed conflict (interstate)</li>
+                <li>Misinformation and disinformation</li>
+                <li>Societal polarization</li>
+              </ol>
+            </div>
+            <div class="card" style="margin-top:12px;">
+              <h4>Why Geoeconomic Risk Surged</h4>
+              <ul>
+                <li>Year of heightened trade policy uncertainty (Trump 2.0 tariffs)</li>
+                <li>Escalating use of sanctions, capital restrictions, weaponized supply chains</li>
+                <li>Growing recognition geoeconomic confrontation could become "full-scale economic war"</li>
+                <li>Economic downturn ↑8 positions; inflation ↑8 positions; asset bubble burst ↑7</li>
+              </ul>
+            </div>
+          </div>
+          <div>
+            <div class="card gold">
+              <h4>What "Economic War" Looks Like</h4>
+              <ul>
+                <li>Port blockades and strategic chokepoint closures</li>
+                <li>Export restrictions on key goods (food, chips, energy)</li>
+                <li>Cancelled contracts and unilateral nationalization</li>
+                <li>Capital controls restricting cross-border investment</li>
+                <li>Competing regulatory regimes fragmenting digital economy</li>
+              </ul>
+            </div>
+            <div class="framework" style="margin-top:12px;">
+              <h4>Strategic Response Imperatives (WEF + BCG)</h4>
+              <ul style="font-size:0.85em;line-height:1.7;padding-left:16px;">
+                <li><strong>Map geopolitical exposure</strong> across value chain nodes</li>
+                <li><strong>Scenario plan</strong> for US–China escalation, Taiwan conflict, sanctions expansion</li>
+                <li><strong>Diversify</strong> regional dependencies and supplier bases</li>
+                <li><strong>Build political intelligence</strong> capability (non-market strategy)</li>
+                <li><strong>Engage multilateral forums</strong> (G20, WTO, AfCFTA) as risk buffers</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===================== SLIDE 13: DIVIDER — AFRICA ===================== -->
+    <div class="slide divider-slide" id="slide-13">
+      <div class="slide-header">
+        <div class="module-num">Section — Africa & Nigeria Lens</div>
+        <h2>Geopolitics and Africa: From Pawn to Player?</h2>
+        <p>How the old and new Cold Wars shaped African development — and why the current geopolitical realignment creates both opportunity and danger for Nigerian and African businesses.</p>
+      </div>
+    </div>
+
+    <!-- ===================== SLIDE 14: AFRICA ===================== -->
+    <div class="slide" id="slide-14">
+      <div class="slide-header">
+        <div class="tag">Block 11 — Nigeria & Africa</div>
+        <h2>Africa in the Geopolitical Contest: Strategic Ambiguity & Opportunity</h2>
+        <div class="subtitle">African states increasingly leverage multipolar competition to extract better terms from all sides</div>
+      </div>
+      <div class="slide-body">
+        <div class="grid-2">
+          <div>
+            <div class="card">
+              <h4>Cold War Legacy in Africa</h4>
+              <ul>
+                <li>African states were proxy battlegrounds: Angola, Mozambique, Ethiopia — Cold War-fuelled conflicts devastated development</li>
+                <li>Structural adjustment imposed by IMF/World Bank (US/West) in 1980s — "lost decade"</li>
+                <li>Post-1991: democratic conditionalities attached to Western aid</li>
+                <li>Debt relief (HIPC) came with governance requirements</li>
+              </ul>
+            </div>
+            <div class="card gold" style="margin-top:12px;">
+              <h4>China's Entry into Africa (2000s–present)</h4>
+              <ul>
+                <li>Belt and Road Initiative: ports, roads, railways, power plants</li>
+                <li>No political conditionalities — "non-interference" principle</li>
+                <li>$170B+ Chinese loans to Africa (2000–2021)</li>
+                <li>China is Africa's largest bilateral trading partner</li>
+                <li>Critics: "debt trap diplomacy" (Hambantota Port, Sri Lanka); "new colonialism" debate</li>
+              </ul>
+            </div>
+          </div>
+          <div>
+            <div class="card red">
+              <h4>New Great Power Competition for Africa</h4>
+              <ul>
+                <li><strong>US:</strong> Prosper Africa, AGOA, Lobito Corridor (copper belt railways)</li>
+                <li><strong>EU:</strong> Global Gateway ($300B alternative to BRI)</li>
+                <li><strong>Russia:</strong> Wagner/Africa Corps, arms deals, military bases (Mali, Niger)</li>
+                <li><strong>Gulf States:</strong> UAE, Saudi Arabia — agricultural land and port access</li>
+                <li><strong>India:</strong> Emerging as alternative technology/finance partner</li>
+              </ul>
+            </div>
+            <div class="card green" style="margin-top:12px;">
+              <h4>Nigeria's Strategic Position</h4>
+              <ul>
+                <li>Africa's largest economy and most populous nation — indispensable partner</li>
+                <li>Critical minerals: lithium, cobalt, tin, tantalum</li>
+                <li>LNG exporter — strategic relevance post-Ukraine energy crisis</li>
+                <li>Digital economy: largest startup ecosystem in Africa (2021–24)</li>
+                <li>Risk: political instability, currency volatility reduce investor confidence</li>
+                <li>Opportunity: AfCFTA — leverage internal African market ($3.4T) as bargaining chip</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===================== SLIDE 15: AFRICA STRATEGY ===================== -->
+    <div class="slide" id="slide-15">
+      <div class="slide-header">
+        <div class="tag">Block 11 (continued)</div>
+        <h2>Africa's Strategic Options: Alignment, Ambiguity & Advantage</h2>
+        <div class="subtitle">Lessons from geopolitical theory for African policymakers and business leaders</div>
+      </div>
+      <div class="slide-body">
+        <div class="grid-3">
+          <div class="card">
+            <h4>Option 1: Bandwagoning</h4>
+            <p>Aligning with the dominant power to gain security and economic benefits. Risk: loss of sovereignty; becoming a proxy; vulnerability to shifts in great-power relations. <em>Example: Some ECOWAS states with France historically.</em></p>
+          </div>
+          <div class="card gold">
+            <h4>Option 2: Balancing</h4>
+            <p>Building coalitions to counterbalance dominant powers. Africa Union voting blocs in UN, BRICS expansion (Ethiopia, Egypt, South Africa). Requires sufficient collective power and coordination.</p>
+          </div>
+          <div class="card green">
+            <h4>Option 3: Strategic Autonomy</h4>
+            <p>Maintaining "strategic ambiguity" — engaging all sides while committing to none. Pan-African diplomacy; AfCFTA as internal bloc; use competition to extract best terms. <em>India's model for the Global South.</em></p>
+          </div>
+        </div>
+        <div class="grid-2" style="margin-top:14px;">
+          <div class="highlight-box">
+            <div class="label">Critical Minerals = Strategic Leverage</div>
+            <p>Africa holds 30% of the world's critical mineral reserves. DRC (cobalt), Zambia (copper), Nigeria (lithium), South Africa (platinum, manganese). As the energy transition accelerates, this leverage will only grow. The question: can Africa capture value rather than just export raw minerals?</p>
+          </div>
+          <div class="framework">
+            <h4>Managerial Application for Nigeria</h4>
+            <ul style="font-size:0.85em;line-height:1.7;padding-left:16px;">
+              <li>Map which geopolitical bloc your supply chain is aligned with</li>
+              <li>Identify critical mineral opportunities in Nigeria/region</li>
+              <li>Use AfCFTA rules-of-origin to attract investment from both blocs</li>
+              <li>Build political risk monitoring system (early-warning indicators)</li>
+              <li>Engage Dangote Group, NNPC, Access Bank as models of non-market strategy</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===================== SLIDE 16: CORPORATE STRATEGY ===================== -->
+    <div class="slide" id="slide-16">
+      <div class="slide-header">
+        <div class="tag">Block 12 — Managerial Frameworks</div>
+        <h2>Corporate Strategy Under Geopolitical Risk</h2>
+        <div class="subtitle">From scenario planning to non-market strategy — the manager's geopolitical toolkit</div>
+      </div>
+      <div class="slide-body">
+        <div class="grid-2">
+          <div>
+            <div class="card">
+              <h4>Step 1: Geopolitical Exposure Mapping</h4>
+              <ul>
+                <li>Map the entire value chain — identify nodes in geopolitically exposed countries</li>
+                <li>Assess revenue concentration by geography/bloc</li>
+                <li>Identify regulatory dependencies (US, EU, Chinese standards)</li>
+                <li>Quantify "exit cost" from key markets (lessons from Russia)</li>
+              </ul>
+            </div>
+            <div class="card gold" style="margin-top:12px;">
+              <h4>Step 2: Scenario Planning</h4>
+              <ul>
+                <li><strong>Scenario A:</strong> Managed rivalry — current de-risking, continued trade</li>
+                <li><strong>Scenario B:</strong> Taiwan conflict — extreme semiconductor/tech disruption</li>
+                <li><strong>Scenario C:</strong> Full trade war — tariffs, capital controls, bloc fragmentation</li>
+                <li><strong>Scenario D:</strong> Geopolitical détente — temporary easing of tensions</li>
+              </ul>
+              <p style="font-size:0.82em;margin-top:6px;color:#5a3e00;">Build strategic plans for each scenario before crisis hits.</p>
+            </div>
+          </div>
+          <div>
+            <div class="card red">
+              <h4>Step 3: Non-Market Strategy</h4>
+              <ul>
+                <li>Engage government affairs teams in all operating jurisdictions</li>
+                <li>Join industry coalitions lobbying for predictable rules</li>
+                <li>Build relationships with multilateral bodies (WTO, AfDB, UN agencies)</li>
+                <li>Use Corporate Political Activity (CPA) — Hillman, Keim & Schuler (2004)</li>
+                <li>Proactive engagement with local community and state — "social license"</li>
+              </ul>
+            </div>
+            <div class="card green" style="margin-top:12px;">
+              <h4>Step 4: Strategic Hedge</h4>
+              <ul>
+                <li>Dual-track supply chains: one for US-regulated markets, one for Chinese market</li>
+                <li>Legal entity structures that minimize sanctions risk</li>
+                <li>Technology stack: identify which standards you depend on (US vs. Chinese)</li>
+                <li>Currency risk: manage FX exposure in multipolar monetary environment</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===================== SLIDE 17: RODRIK FRAMEWORK ===================== -->
+    <div class="slide" id="slide-17">
+      <div class="slide-header">
+        <div class="tag">Supplementary Reading — Rodrik</div>
+        <h2>Rodrik's Globalization Trilemma & the Limits of Hyper-Globalization</h2>
+        <div class="subtitle">Understanding why the retreat from deep globalization was politically inevitable</div>
+      </div>
+      <div class="slide-body">
+        <div class="grid-2-1">
+          <div>
+            <div class="framework">
+              <h4>📐 The Trilemma (Rodrik, 2011)</h4>
+              <p style="font-size:0.86em;line-height:1.6;margin-bottom:10px;">You cannot simultaneously have all three:</p>
+              <div style="display:flex;gap:10px;flex-wrap:wrap;margin-bottom:12px;">
+                <div style="background:#e8f0fe;border-radius:8px;padding:10px 14px;flex:1;min-width:130px;text-align:center;">
+                  <div style="font-size:1.4em;">🌐</div>
+                  <b style="font-size:0.85em;color:#1a56db;">Hyper-Globalization</b>
+                  <p style="font-size:0.78em;color:#1e3a8a;margin-top:4px;">Deep economic integration; minimal borders to trade</p>
+                </div>
+                <div style="background:#fde8e8;border-radius:8px;padding:10px 14px;flex:1;min-width:130px;text-align:center;">
+                  <div style="font-size:1.4em;">🏛️</div>
+                  <b style="font-size:0.85em;color:#9b1c1c;">National Sovereignty</b>
+                  <p style="font-size:0.78em;color:#7f1d1d;margin-top:4px;">States set own economic rules</p>
+                </div>
+                <div style="background:#e8fde8;border-radius:8px;padding:10px 14px;flex:1;min-width:130px;text-align:center;">
+                  <div style="font-size:1.4em;">🗳️</div>
+                  <b style="font-size:0.85em;color:#1a7a1a;">Democracy</b>
+                  <p style="font-size:0.78em;color:#1a5c1a;margin-top:4px;">Domestic populations determine economic policy</p>
+                </div>
+              </div>
+              <p style="font-size:0.83em;line-height:1.55;color:#2c3e50;">The 1990s/2000s bet was that hyper-globalization was compatible with democracy. Rodrik showed this was wrong — deep integration required surrendering national policy space, generating political backlash (Brexit, Trump, populism globally).</p>
+            </div>
+            <div class="key-concept" style="margin-top:12px;">
+              <div class="icon">🔁</div>
+              <div class="content">
+                <h4>The Embedded Liberalism Compromise</h4>
+                <p>The post-WWII order (Bretton Woods) was "embedded liberalism" — moderate globalization that preserved domestic welfare states. This worked. The mistake was abandoning it for hyper-globalization in the 1990s (Rodrik, 2011).</p>
+              </div>
+            </div>
+          </div>
+          <div>
+            <div class="card gold">
+              <h4>Application Today</h4>
+              <ul>
+                <li>US industrial policy (CHIPS Act, IRA) = prioritizing sovereignty over hyper-globalization</li>
+                <li>China's "dual circulation" = internal market + selective external integration</li>
+                <li>AfCFTA = Africa building its own integration zone on its own terms</li>
+                <li>All major powers now embrace "industrial policy" — Rodrik vindicated</li>
+              </ul>
+            </div>
+            <div class="card" style="margin-top:10px;">
+              <h4>Managerial Implication</h4>
+              <p style="font-size:0.85em;line-height:1.55;">The rules of global business are being re-written by sovereign states reasserting policy space. "Trust the market" strategies must now incorporate "trust the state" risk — governments will intervene, subsidize, and restrict in ways that were unimaginable in 2005.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===================== SLIDE 18: SYNTHESIS ===================== -->
+    <div class="slide" id="slide-18">
+      <div class="slide-header">
+        <div class="tag">Session Synthesis</div>
+        <h2>Pulling It Together: The Big Picture</h2>
+        <div class="guiding-q">🎯 How does strategic rivalry reshape market access, technology, finance, and corporate risk?</div>
+      </div>
+      <div class="slide-body">
+        <div class="grid-2">
+          <div>
+            <div class="card">
+              <h4>📌 Core Argument</h4>
+              <p style="font-size:0.87em;line-height:1.65;">The world has entered a period of <strong>geoeconomic competition</strong> — states use economic tools (sanctions, export controls, industrial policy, critical minerals) as instruments of strategic rivalry. This is neither pure Cold War (no ideological blocs, deeply integrated economies) nor pure globalization (efficiency-only no longer sufficient). It is something new: <strong>competitive interdependence</strong>.</p>
+            </div>
+            <div class="card gold" style="margin-top:12px;">
+              <h4>🌐 Four Ways Rivalry Reshapes Business</h4>
+              <ol style="font-size:0.86em;line-height:1.8;padding-left:16px;">
+                <li><strong>Market Access:</strong> Political alignment now determines who can sell where</li>
+                <li><strong>Technology:</strong> Firms must choose between US-standard and China-standard tech stacks</li>
+                <li><strong>Finance:</strong> Dollar weaponization; capital controls; secondary sanctions risk</li>
+                <li><strong>Corporate Risk:</strong> Geopolitical exposure must be priced into investment decisions</li>
+              </ol>
+            </div>
+          </div>
+          <div>
+            <div class="card red">
+              <h4>💡 Frameworks to Apply</h4>
+              <ul>
+                <li><span class="badge badge-oatley">Oatley</span> Power, interdependence, economic statecraft; state-centred trade politics</li>
+                <li><span class="badge badge-rodrik">Rodrik</span> Globalization trilemma; embedded liberalism; industrial policy vindication</li>
+                <li>Farrell & Newman — Weaponized interdependence (chokepoints)</li>
+                <li>CPA theory (Hillman et al.) — non-market strategy</li>
+                <li>PESTLE + Geopolitical Risk overlay</li>
+                <li>Scenario planning (4-quadrant)</li>
+              </ul>
+            </div>
+            <div class="framework" style="margin-top:12px;">
+              <h4>Nigeria/Africa Key Takeaway</h4>
+              <p style="font-size:0.85em;line-height:1.6;">African nations — especially Nigeria — face a pivotal choice: passive recipient of great-power competition, or active shaper of terms through AfCFTA, critical mineral value addition, and strategic ambiguity. The New Cold War is, for Africa, an opportunity if managed with institutional capacity and strategic coherence.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===================== SLIDE 19: EXAM PREP INTRO ===================== -->
+    <div class="slide divider-slide" id="slide-19">
+      <div class="slide-header">
+        <div class="module-num">Exam Preparation</div>
+        <h2>🎓 A-Grade Toolkit for Session 8</h2>
+        <p>Anticipated exam questions, model answer structures, key concepts to master, and common pitfalls to avoid. These are designed to help you demonstrate analytical depth, not just factual recall.</p>
+      </div>
+    </div>
+
+    <!-- ===================== SLIDE 20: EXAM QUESTIONS ===================== -->
+    <div class="slide" id="slide-20">
+      <div class="slide-header">
+        <div class="tag">Exam Preparation</div>
+        <h2>Anticipated Exam Questions — Session 8</h2>
+        <div class="subtitle">Questions test analysis and application, not definition recall. Structure your answers: Concept → Mechanism → Evidence → Managerial implication</div>
+      </div>
+      <div class="slide-body">
+        <div class="exam-q">
+          <div class="q-label">Essay / Short Answer — High Probability</div>
+          <p>How does the concept of "weaponized interdependence" explain the use of economic tools in the US–China strategic rivalry? Illustrate with at least two concrete examples.</p>
+          <div class="hint">Hint: Define concept (Farrell & Newman), explain chokepoint and panopticon effects, use semiconductors and SWIFT as examples, conclude with business implications.</div>
+        </div>
+        <div class="exam-q">
+          <div class="q-label">Case-Based / Applied — High Probability</div>
+          <p>A Nigerian technology company relies on Huawei infrastructure and US-designed chips. How should it manage the geopolitical risks arising from the US–China tech war? Apply relevant frameworks.</p>
+          <div class="hint">Hint: Use geopolitical exposure mapping, scenario planning (Scenario B - tech decoupling), non-market strategy (CPA), dual-track supply chain logic. Reference Oatley's statecraft framework.</div>
+        </div>
+        <div class="exam-q">
+          <div class="q-label">Comparative Analysis — Medium Probability</div>
+          <p>Compare the business environment created by the Old Cold War (US–Soviet) with that of the New Cold War (US–China). In what ways is the current rivalry more challenging for multinational corporations?</p>
+          <div class="hint">Hint: Use the comparison table framework. Key distinction: economic integration makes today's rivalry simultaneously more powerful and harder to navigate than the bipolar separation of the Cold War.</div>
+        </div>
+        <div class="exam-q">
+          <div class="q-label">Theory Application — Medium Probability</div>
+          <p>Using Rodrik's globalization trilemma, explain why the retreat from hyper-globalization was politically inevitable. What are the implications for firms operating in Africa?</p>
+          <div class="hint">Hint: Three prongs of the trilemma; embedded liberalism as the viable compromise; industrial policy resurgence; implications for AfCFTA and Nigerian firms in the new fragmented world.</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===================== SLIDE 21: A-GRADE TIPS ===================== -->
+    <div class="slide" id="slide-21">
+      <div class="slide-header">
+        <div class="tag">Exam Preparation — Continued</div>
+        <h2>A-Grade Answer Structure & Key Concepts to Master</h2>
+      </div>
+      <div class="slide-body">
+        <div class="grid-2">
+          <div>
+            <div class="card gold">
+              <h4>✅ A-Grade Answer Structure (GPEB)</h4>
+              <ol style="font-size:0.86em;line-height:1.8;padding-left:16px;">
+                <li><strong>Define the concept</strong> — cite the author/framework (e.g., "Farrell & Newman's weaponized interdependence")</li>
+                <li><strong>Explain the mechanism</strong> — how does it work? What is the causal logic?</li>
+                <li><strong>Apply to evidence</strong> — at least 2 specific, current examples with data</li>
+                <li><strong>Assess competing explanations</strong> — what would liberals/mercantilists say differently?</li>
+                <li><strong>Managerial/policy implication</strong> — what should a manager/government do?</li>
+                <li><strong>Nigeria/Africa lens</strong> — how does this apply locally? (Shows course engagement)</li>
+              </ol>
+            </div>
+          </div>
+          <div>
+            <div class="card">
+              <h4>📚 Must-Know Concepts (Session 8)</h4>
+              <ul style="font-size:0.85em;line-height:1.8;">
+                <li>Weaponized interdependence (Farrell & Newman)</li>
+                <li>Economic statecraft toolkit (sanctions, export controls, industrial policy)</li>
+                <li>Rodrik's globalization trilemma</li>
+                <li>De-risking vs. decoupling</li>
+                <li>China+1 supply chain strategy</li>
+                <li>Geoeconomic confrontation (WEF #1 risk 2026)</li>
+                <li>Chokepoint effect vs. panopticon effect</li>
+                <li>Embedded liberalism (Rodrik)</li>
+                <li>Power in IPE: market, structural, network</li>
+                <li>Africa's strategic ambiguity in New Cold War</li>
+              </ul>
+            </div>
+            <div class="card red" style="margin-top:12px;">
+              <h4>⚠️ Common Mistakes to Avoid</h4>
+              <ul style="font-size:0.85em;line-height:1.6;">
+                <li>Describing history without applying theory</li>
+                <li>Claiming decoupling is easy (it's extremely costly)</li>
+                <li>Ignoring the Africa/Nigeria angle in this course</li>
+                <li>Confusing de-risking (partial) with decoupling (total separation)</li>
+                <li>Not citing evidence — opinions without data get B grades</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===================== SLIDE 22: REFERENCES ===================== -->
+    <div class="slide" id="slide-22">
+      <div class="slide-header">
+        <div class="tag">Session References</div>
+        <h2>Key Readings & Sources</h2>
+        <div class="subtitle">Core, supplementary, and online sources used in this session</div>
+      </div>
+      <div class="slide-body">
+        <div class="grid-2">
+          <div>
+            <div class="card">
+              <h4>📗 Core Textbook</h4>
+              <ul style="font-size:0.84em;line-height:1.7;">
+                <li>Oatley, T. (2022). <em>International Political Economy</em>, 7th edn. Routledge. <em>[Ch. 1, 5, 16 — Power, Interdependence, Economic Statecraft; State-Centred Trade Politics; Global Capitalist Economy Challenges]</em></li>
+              </ul>
+            </div>
+            <div class="card gold" style="margin-top:10px;">
+              <h4>📘 Supplementary Reading</h4>
+              <ul style="font-size:0.84em;line-height:1.7;">
+                <li>Rodrik, D. (2011). <em>The Globalization Paradox</em>. W.W. Norton. <em>[Trilemma; embedded liberalism; limits of hyper-globalization]</em></li>
+                <li>Farrell, H. & Newman, A. (2019). "Weaponized Interdependence." <em>International Security</em>, 44(1).</li>
+                <li>Miller, C. (2022). <em>Chip War</em>. Simon & Schuster.</li>
+              </ul>
+            </div>
+            <div class="card" style="margin-top:10px;">
+              <h4>📕 Additional Books (Course)</h4>
+              <ul style="font-size:0.84em;line-height:1.7;">
+                <li>Dicken, P. (2023). <em>Global Shift</em>, 8th edn. Guilford Press.</li>
+                <li>Eichengreen, B. (2019). <em>Globalizing Capital</em>, 3rd edn. Princeton UP.</li>
+                <li>Yergin, D. (2020). <em>The New Map</em>. Penguin Press.</li>
+              </ul>
+            </div>
+          </div>
+          <div>
+            <div class="card red">
+              <h4>🌐 Online & Institutional Sources</h4>
+              <ul style="font-size:0.84em;line-height:1.7;">
+                <li>WEF (2026). <em>Global Risks Report 2026: The Age of Competition</em>. reports.weforum.org</li>
+                <li>BCG (2025). <em>The Geopolitical Forces Shaping Business in 2026</em>. bcg.com</li>
+                <li>Brookings Institution. <em>Should the US pursue a new Cold War with China?</em> brookings.edu</li>
+                <li>CSIS (2023). <em>From Cold War to Cold Wars</em>. csis.org</li>
+                <li>Modern Diplomacy (2026). <em>The AI Cold War: US–China Tech Rivalry</em>.</li>
+                <li>Soufan Center (2025). <em>Weaponized Interdependence: Supply Chains Reconfigure</em>.</li>
+              </ul>
+            </div>
+            <div class="card green" style="margin-top:10px;">
+              <h4>📊 Data & Policy Sources</h4>
+              <ul style="font-size:0.84em;line-height:1.7;">
+                <li>IMF World Economic Outlook (2025/26)</li>
+                <li>WTO (2026). <em>Global Trade Update: Who Wins When Trade Policies Shift?</em></li>
+                <li>IEA Critical Minerals Report (2023)</li>
+                <li>US CHIPS and Science Act (2022) — congress.gov</li>
+                <li>EU Global Gateway Strategy (2022) — ec.europa.eu</li>
+              </ul>
+            </div>
+            <div class="highlight-box" style="margin-top:10px;">
+              <div class="label">Session Complete</div>
+              <p>Session 8 covered. Session 9 next: <em>International Trade — Socio-Political Issues and Negotiation</em> (EU-EAC simulation case).</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div><!-- end #slide-area -->
+
+  <!-- BOTTOM CONTROLS -->
+  <div id="controls">
+    <div class="btn-group">
+      <button class="nav-btn" id="prevBtn" onclick="changeSlide(-1)" disabled>◀ Prev</button>
+      <button class="nav-btn" onclick="goToSlide(1)">⌂ Start</button>
+      <button class="nav-btn" onclick="goToSlide(2)">☰ Agenda</button>
+      <button class="nav-btn" onclick="goToSlide(19)">🎓 Exam Prep</button>
+      <button class="nav-btn" id="nextBtn" onclick="changeSlide(1)">Next ▶</button>
+    </div>
+    <div class="btn-group">
+      <button class="export-btn" onclick="exportPDF()">⬇ PDF</button>
+      <button class="export-btn" onclick="exportPPTX()">⬇ PPTX</button>
+    </div>
+  </div>
+</div><!-- end #presentation -->
+
+<script>
+  const TOTAL_SLIDES = 22;
+  let current = 1;
+
+  function goToSlide(n) {
+    if (n < 1 || n > TOTAL_SLIDES) return;
+    document.getElementById('slide-' + current).classList.remove('active');
+    current = n;
+    document.getElementById('slide-' + current).classList.add('active');
+    document.getElementById('slide-counter').textContent = current + ' / ' + TOTAL_SLIDES;
+    document.getElementById('progress-bar').style.width = (current / TOTAL_SLIDES * 100) + '%';
+    document.getElementById('prevBtn').disabled = (current === 1);
+    document.getElementById('nextBtn').disabled = (current === TOTAL_SLIDES);
+  }
+
+  function changeSlide(dir) { goToSlide(current + dir); }
+
+  // Keyboard navigation
+  document.addEventListener('keydown', function(e) {
+    if (e.key === 'ArrowRight' || e.key === 'ArrowDown' || e.key === 'PageDown') changeSlide(1);
+    if (e.key === 'ArrowLeft'  || e.key === 'ArrowUp'   || e.key === 'PageUp')   changeSlide(-1);
+    if (e.key === 'Home') goToSlide(1);
+    if (e.key === 'End')  goToSlide(TOTAL_SLIDES);
+  });
+
+  // Touch/swipe
+  let touchStartX = 0;
+  document.addEventListener('touchstart', e => { touchStartX = e.changedTouches[0].screenX; });
+  document.addEventListener('touchend', e => {
+    const dx = e.changedTouches[0].screenX - touchStartX;
+    if (dx < -50) changeSlide(1);
+    if (dx > 50)  changeSlide(-1);
+  });
+
+  // PDF Export
+  function exportPDF() {
+    const link = document.createElement('a');
+    link.href = 'javascript:void(0)';
+    alert('To save as PDF:\n\n1. Press Ctrl+P (or Cmd+P on Mac)\n2. Choose "Save as PDF" as destination\n3. Set layout to Landscape\n4. Click Save\n\nAll 22 slides will print.');
+    window.print();
+  }
+
+  // PPTX Export — generate via PptxGenJS CDN
+  function exportPPTX() {
+    const scriptId = 'pptxgenjs';
+    if (!document.getElementById(scriptId)) {
+      const sc = document.createElement('script');
+      sc.id = scriptId;
+      sc.src = 'https://cdnjs.cloudflare.com/ajax/libs/pptxgenjs/3.12.0/pptxgen.bundled.js';
+      sc.onload = buildPPTX;
+      document.head.appendChild(sc);
+    } else {
+      buildPPTX();
+    }
+  }
+
+  function buildPPTX() {
+    const pptx = new PptxGenJS();
+    pptx.layout = 'LAYOUT_WIDE';
+    pptx.author = 'GPEB MiM — LBS';
+    pptx.subject = 'Session 8: Geopolitical Relations and Business';
+
+    const NAVY = '1a2744';
+    const GOLD = 'c8a84b';
+    const BLUE = '003087';
+    const WHITE = 'FFFFFF';
+    const LIGHT = 'f4f6fb';
+    const RED   = 'c0392b';
+    const GREEN = '27ae60';
+
+    const slides_data = [
+      {
+        title: 'Session 8: Geopolitical Relations and Business',
+        subtitle: 'Old and New Cold Wars',
+        type: 'title',
+        bullets: ['LBS Masters in Management — Global Political Environment of Business',
+                  'Module 2: Monetary Policy, Geopolitics & Trade',
+                  'Guiding Q: How does strategic rivalry reshape market access, technology, finance, and corporate risk?']
+      },
+      {
+        title: 'Block 1: IPE Foundations — Power & Interdependence',
+        type: 'content',
+        bullets: [
+          'IPE: how politics shapes global economy and vice versa (Oatley, 2022)',
+          'Power types: Market power | Structural power | Network power',
+          'Three IPE traditions: Mercantilism, Liberalism, Marxism',
+          'Interdependence creates both opportunity AND vulnerability',
+          'Deep integration = leverage for states controlling key network nodes',
+          'Managerial insight: firms do not operate in a political vacuum'
+        ]
+      },
+      {
+        title: 'Block 2: The Old Cold War (1947–1991)',
+        type: 'content',
+        bullets: [
+          'Ideological: Liberal capitalism vs. Soviet socialism',
+          'Two near-autarkic blocs — minimal economic integration',
+          'Competition via proxy wars, arms race, space race',
+          'Marshall Plan (1948): economic power to bind Western Europe',
+          'African nations were proxy battlegrounds — devastated development',
+          'Cold War military R&D seeded semiconductors, internet, satellites'
+        ]
+      },
+      {
+        title: 'Block 3: The New Cold War — US-China Competition',
+        type: 'content',
+        bullets: [
+          'WEF 2026: Geoeconomic confrontation ranked #1 global risk (↑8 positions)',
+          'US–China bilateral trade: ~$688B despite rivalry (deep integration)',
+          'Key arenas: Technology (AI, chips), Critical minerals, Finance, Digital infra',
+          'Belt & Road Initiative vs. US Prosper Africa / EU Global Gateway',
+          'Trade war (2018→) → tech war → supply chain fragmentation',
+          'Africa/Global South: competition for influence, resources, votes'
+        ]
+      },
+      {
+        title: 'Block 4: Old vs New Cold War — Critical Differences',
+        type: 'content',
+        bullets: [
+          'Economic integration: Near-zero (old) vs. Deep ($688B trade, old)',
+          'Ideological divide: Sharp (old) vs. Blurred — China uses capitalist tools',
+          'Military: Peer nuclear parity (old) vs. Unstable power transition (new)',
+          'Battleground: European land/proxy wars (old) vs. Tech stacks, supply chains, naval (new)',
+          'Tools: Arms race (old) vs. Export controls, sanctions, industrial policy (new)',
+          'Third parties: Forced to choose (old) vs. Strategic ambiguity possible (new)'
+        ]
+      },
+      {
+        title: 'Block 5: Economic Statecraft Toolkit',
+        type: 'content',
+        bullets: [
+          'Sanctions: Financial (SWIFT), targeted entities, secondary sanctions (Iran, Russia)',
+          'Export controls: Entity lists, FDPR — US banned advanced chips to China (2022, 2025)',
+          'Industrial policy: CHIPS Act ($52B), IRA, Made in China 2025',
+          'Financial coercion: Dollar weaponization, blocking IMF access, yuan internationalization',
+          'Infrastructure statecraft: Belt & Road vs. B3W/Global Gateway',
+          'Resource control: China controls 60%+ rare earth processing; April 2025 restrictions'
+        ]
+      },
+      {
+        title: 'Block 6: Weaponized Interdependence (Farrell & Newman, 2019)',
+        type: 'content',
+        bullets: [
+          'Global networks have CHOKEPOINTS — nodes all flows must pass through',
+          'States controlling chokepoints can weaponize them for coercion',
+          'Panopticon effect: using chokepoint for surveillance (SWIFT → US intelligence)',
+          'Chokepoint effect: restricting access to punish (Russia SWIFT exclusion)',
+          'Semiconductors: US controls EDA software → controls global chip production',
+          'Rodrik link: validates trilemma — hyper-globalization created strategic vulnerabilities'
+        ]
+      },
+      {
+        title: 'Block 7: Technology War — Chips, AI & Critical Minerals',
+        type: 'content',
+        bullets: [
+          'Semiconductors: ~90% advanced chips from TSMC (Taiwan) — single chokepoint',
+          'US Oct 2022 / Mar 2025: export controls on AI chips (H100, A100) to China',
+          'China response: Huawei Ascend 910C (600K units planned 2026), Mate 60 Pro',
+          'AI race: DeepSeek R1 (Jan 2025) trained frontier AI at fraction of US cost',
+          'Critical minerals: DRC cobalt, Nigeria lithium — new geopolitical currency',
+          'China April 2025: restricted 7 rare earths including gallium and germanium'
+        ]
+      },
+      {
+        title: 'Block 8: Supply Chain Fragmentation & De-risking',
+        type: 'content',
+        bullets: [
+          'Decoupling (full separation) vs. De-risking (reduce strategic dependencies)',
+          'Friend-shoring: relocate to geopolitically aligned partners',
+          'China+1 strategy: Apple→India, Samsung→Vietnam, Tesla→Mexico',
+          'IMF: full decoupling could reduce global GDP by up to 7% (~$7.4 trillion)',
+          'WTO revised 2026 trade growth forecast down to 1.8% from 2.5%',
+          'Africa opportunity: new production hub if institutions/infrastructure ready'
+        ]
+      },
+      {
+        title: 'Block 9: Russia–Ukraine War — Energy Geopolitics',
+        type: 'content',
+        bullets: [
+          'Feb 2022: Russia excluded from SWIFT — weaponized interdependence in action',
+          '$300B+ Russian reserves frozen; $60/barrel G7 oil price cap',
+          'Russia weaponized gas → European energy crisis (gas prices 10x above normal)',
+          '300+ MNCs exited Russia: McDonald\'s, BP, Shell, IKEA — exit cost was enormous',
+          'Food inflation: Black Sea grain collapse hit developing nations hardest',
+          'Nigeria: record LNG inquiries from Europe; food inflation spike; strategic ambiguity in UN'
+        ]
+      },
+      {
+        title: 'Block 10: WEF Global Risks Report 2026',
+        type: 'content',
+        bullets: [
+          '#1 Risk 2026: Geoeconomic confrontation (18% say most likely to trigger crisis)',
+          'Escalating tools: sanctions, regulations, capital restrictions, supply chain weaponization',
+          'Economic war scenarios: port blockades, export bans, cancelled contracts, capital controls',
+          'Economic downturn ↑8 positions; inflation ↑8; asset bubble burst ↑7',
+          'Strategic responses: geopolitical mapping, scenario planning, supply diversification',
+          'Political intelligence = core corporate capability in the Age of Competition'
+        ]
+      },
+      {
+        title: 'Block 11: Africa & Nigeria in the New Cold War',
+        type: 'content',
+        bullets: [
+          'Old Cold War: Africa was proxy battleground; structural adjustment imposed by West',
+          'China entry: BRI, no conditionalities, $170B+ loans (2000–2021)',
+          'New competition: US Prosper Africa, EU Global Gateway, Russia Wagner/Africa Corps',
+          'Nigeria: largest economy, critical minerals (lithium, tin), LNG exporter, digital hub',
+          'Strategic options: Bandwagoning | Balancing | Strategic Autonomy',
+          'AfCFTA ($3.4T market) = Africa\'s bargaining chip in the new geoeconomic order'
+        ]
+      },
+      {
+        title: 'Block 12: Corporate Strategy Under Geopolitical Risk',
+        type: 'content',
+        bullets: [
+          'Step 1: Geopolitical exposure mapping — value chain, revenue concentration, tech dependencies',
+          'Step 2: Scenario planning — A: managed rivalry | B: Taiwan conflict | C: full trade war | D: détente',
+          'Step 3: Non-market strategy — CPA (Hillman et al.), multilateral engagement, social license',
+          'Step 4: Strategic hedge — dual-track supply chains, legal entity structure, FX management',
+          'Treat geopolitical risk with same urgency as AI, digitization, climate (BCG 2025)',
+          'Nigeria model: Dangote Group uses non-market strategy effectively across African states'
+        ]
+      },
+      {
+        title: 'Rodrik\'s Globalization Trilemma',
+        type: 'content',
+        bullets: [
+          'Cannot simultaneously have: Hyper-globalization + National sovereignty + Democracy',
+          'Post-WWII embedded liberalism: moderate globalization preserved domestic policy space — worked',
+          '1990s mistake: hyper-globalization required surrendering national policy space → backlash',
+          'Result: Brexit, Trump, populism — democratic rejection of hyper-globalization',
+          'Today: all major powers embrace industrial policy (Rodrik vindicated)',
+          'For firms: "trust the state" risk now equals "trust the market" risk'
+        ]
+      },
+      {
+        title: 'Exam Preparation: A-Grade Answer Structure',
+        type: 'content',
+        bullets: [
+          '1. Define the concept — cite the author/framework precisely',
+          '2. Explain the mechanism — causal logic, not just description',
+          '3. Apply to evidence — at least 2 specific current examples with data',
+          '4. Assess competing explanations — liberal vs. mercantilist views',
+          '5. Managerial/policy implication — what should a manager DO?',
+          '6. Nigeria/Africa lens — shows engagement with course specific context'
+        ]
+      },
+      {
+        title: 'Anticipated Exam Questions — Session 8',
+        type: 'content',
+        bullets: [
+          'Q1: Explain weaponized interdependence using 2+ examples from US-China rivalry',
+          'Q2: How should a Nigerian tech firm manage US-China tech war exposure? (frameworks)',
+          'Q3: Compare Old Cold War vs New Cold War business environments — key differences?',
+          'Q4: Using Rodrik\'s trilemma, why was retreat from hyper-globalization inevitable?',
+          'Q5: Evaluate Africa\'s strategic options in the new multipolar geopolitical order',
+          'Q6: How do export controls and sanctions reshape market access for MNCs?'
+        ]
+      },
+      {
+        title: 'Key Readings — Session 8',
+        type: 'content',
+        bullets: [
+          'Oatley, T. (2022) International Political Economy, 7th edn. [Ch.1, 5, 16]',
+          'Rodrik, D. (2011) The Globalization Paradox — trilemma, embedded liberalism',
+          'Farrell & Newman (2019) Weaponized Interdependence — International Security 44(1)',
+          'WEF (2026) Global Risks Report 2026: The Age of Competition',
+          'BCG (2025) The Geopolitical Forces Shaping Business in 2026',
+          'Miller, C. (2022) Chip War — Simon & Schuster'
+        ]
+      }
+    ];
+
+    slides_data.forEach((sd, i) => {
+      const slide = pptx.addSlide();
+
+      if (sd.type === 'title') {
+        slide.addShape(pptx.ShapeType.rect, { x: 0, y: 0, w: '100%', h: '100%', fill: { color: NAVY } });
+        slide.addShape(pptx.ShapeType.rect, { x: 0, y: '80%', w: '100%', h: '20%', fill: { color: BLUE } });
+        slide.addText(sd.title, { x: 0.5, y: 1.5, w: 9, h: 2, fontSize: 32, bold: true, color: WHITE, fontFace: 'Segoe UI' });
+        slide.addText(sd.subtitle, { x: 0.5, y: 3.8, w: 9, h: 0.6, fontSize: 20, color: GOLD, fontFace: 'Segoe UI' });
+        sd.bullets.forEach((b, bi) => {
+          slide.addText(b, { x: 0.5, y: 4.5 + bi * 0.45, w: 9, h: 0.4, fontSize: 13, color: 'ccccdd', fontFace: 'Segoe UI' });
+        });
+      } else {
+        // Header bar
+        slide.addShape(pptx.ShapeType.rect, { x: 0, y: 0, w: '100%', h: 1.2, fill: { color: NAVY } });
+        slide.addShape(pptx.ShapeType.rect, { x: 0, y: 1.2, w: '100%', h: 0.05, fill: { color: GOLD } });
+        slide.addText(sd.title, { x: 0.3, y: 0.1, w: 9.4, h: 1.0, fontSize: 20, bold: true, color: WHITE, fontFace: 'Segoe UI', valign: 'middle' });
+
+        // Content bullets
+        const bulletObjs = sd.bullets.map(b => ({ text: b, options: { bullet: true, fontSize: 14, color: '1a1a2e', paraSpaceAfter: 5, fontFace: 'Segoe UI' } }));
+        slide.addShape(pptx.ShapeType.rect, { x: 0.3, y: 1.4, w: 9.4, h: 4.8, fill: { color: 'f4f6fb' }, line: { color: 'dde3f0', width: 1 }, rectRadius: 0.1 });
+        slide.addText(bulletObjs, { x: 0.5, y: 1.5, w: 9.0, h: 4.5, fontSize: 14, color: '1a1a2e', fontFace: 'Segoe UI', valign: 'top' });
+
+        // Footer
+        slide.addShape(pptx.ShapeType.rect, { x: 0, y: 6.8, w: '100%', h: 0.45, fill: { color: NAVY } });
+        slide.addText('GPEB Session 8 — LBS MiM | Geopolitical Relations and Business', {
+          x: 0.3, y: 6.83, w: 7, h: 0.35, fontSize: 9, color: 'aabbcc', fontFace: 'Segoe UI'
+        });
+        slide.addText(`Slide ${i + 1} / ${slides_data.length}`, {
+          x: 8.5, y: 6.83, w: 1.2, h: 0.35, fontSize: 9, color: GOLD, fontFace: 'Segoe UI', align: 'right'
+        });
+      }
+    });
+
+    pptx.writeFile({ fileName: 'GPEB_Session8_Geopolitics_and_Business.pptx' })
+      .then(() => console.log('PPTX saved'))
+      .catch(err => alert('PPTX export error: ' + err));
+  }
+</script>
+</body>
+</html>
